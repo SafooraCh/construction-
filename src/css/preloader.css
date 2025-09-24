@@ -1,0 +1,104 @@
+/* src/css/preloader.css */
+
+/* Preloader Container */
+#preloader-active {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Preloader Inner Container */
+.preloader {
+  position: relative;
+  width: 150px;
+  height: 150px;
+}
+
+/* Preloader Circle */
+.preloader-circle {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 3px solid rgba(255, 84, 0, 0.2);
+  border-radius: 50%;
+  border-top-color: #ff5400;
+  animation: spin 1s linear infinite;
+}
+
+/* Preloader Image Container */
+.preloader-img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+/* Preloader Image */
+.preloader-img img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Spin Animation */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Fade Out Animation */
+.preloader-fade-out {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .preloader {
+    width: 120px;
+    height: 120px;
+  }
+
+  .preloader-img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 576px) {
+  .preloader {
+    width: 100px;
+    height: 100px;
+  }
+
+  .preloader-img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .preloader-circle {
+    border-width: 2px;
+  }
+}

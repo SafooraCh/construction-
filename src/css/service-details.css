@@ -1,0 +1,358 @@
+/* servicedetail.css */
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .service-details-area {
+    padding: 60px 0;
+  }
+
+  .service-details-cap h4 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .service-details-info {
+    margin-top: 30px;
+  }
+
+  .features-cap {
+    margin-bottom: 30px;
+  }
+
+  .single-process {
+    margin-bottom: 30px;
+  }
+
+  .single-price {
+    margin-bottom: 30px;
+  }
+
+  .service-details-navigation {
+    margin-top: 30px;
+  }
+
+  .prev-service,
+  .next-service {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-title-area {
+    padding: 100px 0;
+  }
+
+  .service-details-area {
+    padding: 40px 0;
+  }
+
+  .service-details-cap h4 {
+    font-size: 22px;
+  }
+
+  .service-details-cap p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  .service-details-info h4 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .service-details-info ul {
+    margin-bottom: 20px;
+  }
+
+  .service-details-info ul li {
+    font-size: 15px;
+    padding: 8px 0;
+  }
+
+  .service-details-features h4,
+  .service-details-process h4,
+  .service-details-benefits h4,
+  .service-details-pricing h4 {
+    font-size: 20px;
+    margin-bottom: 20px;
+  }
+
+  .features-icon {
+    margin-bottom: 15px;
+  }
+
+  .features-cap h5 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .features-cap p {
+    font-size: 15px;
+  }
+
+  .process-number {
+    margin-bottom: 15px;
+  }
+
+  .single-process h5 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .single-process p {
+    font-size: 15px;
+  }
+
+  .benefits-list ul li {
+    font-size: 15px;
+    padding: 8px 0;
+  }
+
+  .price-header h5 {
+    font-size: 18px;
+  }
+
+  .price-header h2 {
+    font-size: 24px;
+  }
+
+  .price-body ul li {
+    font-size: 15px;
+    padding: 8px 0;
+  }
+
+  .service-nav-text h5 {
+    font-size: 16px;
+  }
+
+  .service-nav-text p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  .page-title-area {
+    padding: 80px 0;
+  }
+
+  .page-tittle h2 {
+    font-size: 28px;
+  }
+
+  .breadcrumb-menu {
+    margin-top: 10px;
+  }
+
+  .breadcrumb-menu .breadcrumb-item {
+    font-size: 14px;
+  }
+
+  .service-details-area {
+    padding: 30px 0;
+  }
+
+  .service-details-cap h4 {
+    font-size: 20px;
+  }
+
+  .service-details-cap p {
+    font-size: 15px;
+  }
+
+  .service-details-info h4 {
+    font-size: 18px;
+  }
+
+  .service-details-info ul li {
+    font-size: 14px;
+    padding: 6px 0;
+  }
+
+  .service-details-info .btn {
+    padding: 8px 20px;
+    font-size: 14px;
+  }
+
+  .service-details-features h4,
+  .service-details-process h4,
+  .service-details-benefits h4,
+  .service-details-pricing h4 {
+    font-size: 18px;
+  }
+
+  .features-icon {
+    margin-bottom: 10px;
+  }
+
+  .features-icon i {
+    font-size: 32px;
+  }
+
+  .features-cap h5 {
+    font-size: 16px;
+  }
+
+  .features-cap p {
+    font-size: 14px;
+  }
+
+  .process-number span {
+    font-size: 24px;
+  }
+
+  .single-process h5 {
+    font-size: 16px;
+  }
+
+  .single-process p {
+    font-size: 14px;
+  }
+
+  .benefits-list ul li {
+    font-size: 14px;
+    padding: 6px 0;
+  }
+
+  .benefits-list ul li i {
+    font-size: 14px;
+  }
+
+  .price-header h5 {
+    font-size: 16px;
+  }
+
+  .price-header h2 {
+    font-size: 22px;
+  }
+
+  .price-header span {
+    font-size: 14px;
+  }
+
+  .price-body ul li {
+    font-size: 14px;
+    padding: 6px 0;
+  }
+
+  .price-footer .btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+
+  .service-nav-text h5 {
+    font-size: 15px;
+  }
+
+  .service-nav-text p {
+    font-size: 13px;
+  }
+
+  .prev-service i,
+  .next-service i {
+    font-size: 18px;
+  }
+}
+
+/* Image responsiveness */
+.service-details-img img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Features, Process, Benefits, and Pricing sections responsiveness */
+.features-cap,
+.single-process,
+.single-price {
+  background: #fff;
+  border-radius: 8px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.features-cap:hover,
+.single-process:hover,
+.single-price:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.features-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: #f2f2f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+}
+
+.features-icon i {
+  font-size: 30px;
+  color: #ff5400;
+}
+
+.process-number {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: #ff5400;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-weight: 600;
+}
+
+.price-header {
+  background: #f8f8f8;
+  padding: 20px;
+  border-radius: 8px 8px 0 0;
+}
+
+.price-body {
+  padding: 20px;
+}
+
+.price-footer {
+  padding: 0 20px 20px;
+}
+
+/* Navigation arrows */
+.prev-service,
+.next-service {
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.prev-service:hover,
+.next-service:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.prev-service i,
+.next-service i {
+  font-size: 24px;
+  color: #ff5400;
+  margin: 0 15px;
+}
+
+.next-service {
+  justify-content: flex-end;
+}
+
+.next-service i {
+  order: 2;
+  margin: 0 0 0 15px;
+}

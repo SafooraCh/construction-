@@ -1,0 +1,427 @@
+/* src/css/services.css */
+
+/* Breadcrumb Styles */
+.page-title-area {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.page-title-area::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+.page-tittle {
+  position: relative;
+  z-index: 2;
+}
+
+.page-tittle h2 {
+  color: #fff;
+  font-size: 50px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.breadcrumb-menu {
+  margin-top: 10px;
+}
+
+.breadcrumb {
+  background: none;
+  padding: 0;
+  margin: 0;
+}
+
+.breadcrumb-item {
+  color: #fff;
+}
+
+.breadcrumb-item a {
+  color: #ff5f13;
+  text-decoration: none;
+}
+
+.breadcrumb-item.active {
+  color: #fff;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+  color: #fff;
+  content: ">";
+}
+
+/* Services Area Styles */
+.services-area1 {
+  padding: 80px 0;
+}
+
+.section-tittle {
+  position: relative;
+  margin-bottom: 55px;
+}
+
+.section-tittle .front-text h2 {
+  font-size: 60px;
+  font-weight: 700;
+  color: #0e132a;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.section-tittle .back-text {
+  position: absolute;
+  top: -50px;
+  right: 0;
+  font-size: 120px;
+  font-weight: 800;
+  color: transparent;
+  -webkit-text-stroke: 1px #f6f7f8;
+  text-transform: uppercase;
+  z-index: -1;
+}
+
+/* Service Cards */
+.single-service-cap {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.single-service-cap:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.service-img {
+  overflow: hidden;
+  position: relative;
+}
+
+.service-img img {
+  width: 100%;
+  height: auto;
+  transition: all 0.5s ease;
+}
+
+.single-service-cap:hover .service-img img {
+  transform: scale(1.1);
+}
+
+.service-cap {
+  padding: 25px 30px;
+  background: #fcfdff;
+  position: relative;
+  z-index: 1;
+}
+
+.service-cap h4 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  line-height: 1.3;
+}
+
+.service-cap h4 a {
+  color: #0e132a;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.single-service-cap:hover .service-cap h4 a {
+  color: #ff5f13;
+}
+
+.more-btn {
+  color: #161e46;
+  font-size: 14px;
+  font-weight: 500;
+  display: inline-block;
+  margin-bottom: 10px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.more-btn i {
+  color: #161e46;
+  background: transparent;
+  width: 38px;
+  height: 38px;
+  display: inline-block;
+  line-height: 38px;
+  text-align: center;
+  font-size: 15px;
+  margin-left: 10px;
+  border-radius: 50%;
+  transition: all 0.4s ease;
+}
+
+.single-service-cap:hover .more-btn {
+  color: #ff5f13;
+}
+
+.single-service-cap:hover .more-btn i {
+  color: #fff;
+  background: #ff5f13;
+}
+
+.service-icon {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  z-index: 2;
+  transition: all 0.3s ease;
+}
+
+.service-icon img {
+  max-width: 30px;
+  max-height: 30px;
+}
+
+.single-service-cap:hover .service-icon {
+  transform: translateY(-10px);
+  background: #ff5f13;
+}
+
+/* Service Process Area */
+.service-process-area {
+  padding: 80px 0;
+  background: #f8f9fa;
+}
+
+.single-process {
+  background: #fff;
+  border-radius: 8px;
+  padding: 40px 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  margin-bottom: 30px;
+  height: 100%;
+  transition: all 0.3s ease;
+}
+
+.single-process:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.process-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 25px;
+  background: #f8f9fa;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.process-icon img {
+  max-width: 40px;
+  max-height: 40px;
+}
+
+.single-process:hover .process-icon {
+  background: #ff5f13;
+}
+
+.process-cap h4 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #0e132a;
+  margin-bottom: 15px;
+}
+
+.single-process:hover .process-cap h4 {
+  color: #ff5f13;
+}
+
+.process-cap p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Responsive Styles */
+@media (max-width: 991px) {
+  .services-area1,
+  .service-process-area {
+    padding: 60px 0;
+  }
+
+  .section-tittle .front-text h2 {
+    font-size: 48px;
+  }
+
+  .section-tittle .back-text {
+    font-size: 100px;
+  }
+
+  .service-cap {
+    padding: 20px 25px;
+  }
+
+  .service-cap h4 {
+    font-size: 20px;
+  }
+
+  .single-process {
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 767px) {
+  .page-tittle h2 {
+    font-size: 36px;
+  }
+
+  .section-tittle .front-text h2 {
+    font-size: 40px;
+  }
+
+  .section-tittle .back-text {
+    font-size: 80px;
+  }
+
+  .services-area1,
+  .service-process-area {
+    padding: 50px 0;
+  }
+
+  .single-service-cap {
+    margin-bottom: 20px;
+  }
+
+  .service-cap {
+    padding: 20px;
+  }
+
+  .service-cap h4 {
+    font-size: 18px;
+  }
+
+  .service-icon {
+    width: 50px;
+    height: 50px;
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .service-icon img {
+    max-width: 25px;
+    max-height: 25px;
+  }
+
+  .single-process {
+    padding: 25px 20px;
+    margin-bottom: 20px;
+  }
+
+  .process-icon {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 20px;
+  }
+
+  .process-cap h4 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 575px) {
+  .page-title-area {
+    padding: 100px 0 80px;
+  }
+
+  .page-tittle h2 {
+    font-size: 28px;
+  }
+
+  .services-area1,
+  .service-process-area {
+    padding: 40px 0;
+  }
+
+  .section-tittle .front-text h2 {
+    font-size: 32px;
+  }
+
+  .section-tittle .back-text {
+    font-size: 60px;
+  }
+
+  .service-cap {
+    padding: 15px;
+  }
+
+  .service-cap h4 {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+
+  .more-btn {
+    font-size: 13px;
+  }
+
+  .more-btn i {
+    width: 32px;
+    height: 32px;
+    line-height: 32px;
+    font-size: 12px;
+  }
+
+  .service-icon {
+    width: 40px;
+    height: 40px;
+    bottom: 10px;
+    right: 10px;
+  }
+
+  .service-icon img {
+    max-width: 20px;
+    max-height: 20px;
+  }
+
+  .single-process {
+    padding: 20px 15px;
+  }
+
+  .process-icon {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 15px;
+  }
+
+  .process-icon img {
+    max-width: 30px;
+    max-height: 30px;
+  }
+
+  .process-cap h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .process-cap p {
+    font-size: 14px;
+  }
+}
